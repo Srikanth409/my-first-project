@@ -1,2 +1,1 @@
-# my-first-project
-My first python project 
+E project lo nenu python basics nerchukuna
